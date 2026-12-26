@@ -3,10 +3,10 @@
 # Tim ~ Audit Portfolio
 
 - [About](#about)
-- [Contributions](#contributions)
-- [Bug Bounties](#bug-bounties)
-- [Competitive Audits](#competitive-audits)
+-[Bug Bounties](#bug-bounties)
 - [Private Audits](#private-audits)
+- [Contributions](#contributions)
+- [Competitive Audits](#competitive-audits)
 - [Training](#training)
 
 # About
@@ -23,12 +23,6 @@ Reach me via:
 - Cyfrin profile: [timsilva1120](https://profiles.cyfrin.io/u/timsilva1120)
 - GitHub: [Timsilve](https://github.com/Timsilve)
 
-# Contributions
-
-| **Work** | **Description** | **Link** |
-|----------|-----------------|----------|
-| Vault Guardians audit | Practice audit with about 14 findings and Foundry proofs of concept |  |
-| MyCut audit | Cyfrin First Flight #23, 3 findings |  |
 
 # Bug Bounties
 
@@ -38,17 +32,28 @@ Reach me via:
 | Arcadia Finance | HackenProof | 1 valid finding (duplicate) | Private |
 | Shift DeFi | Self-hosted bounty | 1 valid finding (duplicate) | Private |
 
-# Competitive Audits
-
-| **Contest** | **Description** | **Result** |
-|-------------|-----------------|------------|
-| Cyfrin First Flight #23 (MyCut) | Pot and reward distribution contract | 3 findings |
 
 # Private Audits
 
 | **Client** | **Description** | **Lang** | **Report** |
 |------------|-----------------|----------|------------|
 | NDA | Paid private audit, DeFi protocol | Solidity | NDA |
+
+# Contributions
+
+| **Work** | **Description** | **Link** |
+|----------|-----------------|----------|
+| Vault Guardians audit | Practice audit with about 14 findings and Foundry proofs of concept |  |
+| MyCut audit | Cyfrin First Flight #23, 3 findings |  |
+
+
+# Competitive Audits
+
+| **Contest** | **Description** | **Result** |
+|-------------|-----------------|------------|
+| Cyfrin First Flight #23 (MyCut) | Pot and reward distribution contract | 3 findings |
+
+
 
 # Training
 
