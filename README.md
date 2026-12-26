@@ -11,10 +11,17 @@
 
 # About
 
-Tim is a smart contract security researcher focused on DeFi
-protocols and vault logic. Trained through Cyfrin Updraft, with
-live findings on HackenProof and other bounty programs. Proficient
-in Solidity and Foundry (unit, fuzz, and invariant testing).
+Tim (@timsilva112) is a Smart Contract Security Researcher focused on identifying vulnerabilities in DeFi protocols and Solidity-based systems. He actively participates in competitive audits on CodeHawks and conducts independent vulnerability research through HackenProof, Immunefi, and Sherlock.
+He works primarily with Solidity and Foundry for security testing, proof-of-concept exploit development, and vulnerability validation.
+
+
+He is also developing an independent smart contract security analysis tool designed to detect potentially fund-draining vulnerability patterns, with a secondary review stage focused on identifying deeper logical vulnerabilities.
+
+Beyond blockchain security, Tim is pursuing a Doctor of Pharmacy (PharmD) degree at the University of Nigeria, Nsukka.
+
+For private audit and security consulting inquiries, reach out via:
+
+
 
 Reach me via:
 - Twitter: [@timsilva112](https://x.com/timsilva112)
