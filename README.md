@@ -11,7 +11,7 @@
 
 # About
 
-Tim (@timsilva112) is a Smart Contract Security Researcher focused on identifying vulnerabilities in DeFi protocols and Solidity-based systems. He actively participates in competitive audits on CodeHawks and conducts independent vulnerability research through HackenProof, Immunefi, and Sherlock.
+Tim [@timsilva112](https://x.com/timsilva112) is a Smart Contract Security Researcher focused on identifying vulnerabilities in DeFi protocols and Solidity-based systems. He actively participates in competitive audits on CodeHawks and conducts independent vulnerability research through HackenProof, Immunefi, and Sherlock.
 He works primarily with Solidity and Foundry for security testing, proof-of-concept exploit development, and vulnerability validation.
 
 
